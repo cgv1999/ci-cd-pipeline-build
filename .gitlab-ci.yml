@@ -1,0 +1,12 @@
+stages:
+  - explore
+
+Make pipeline reproducible:
+  stage: explore
+  script:
+    - echo "🎉 Pipeline triggered by push event."
+    - echo "🐧 Running on Linux."
+    - echo "🔎 Branch: $CI_COMMIT_REF_NAME"
+    - echo "📂 Repository: $CI_PROJECT_PATH"
+    - ls -la
+    - echo "🍏 Job completed!"
